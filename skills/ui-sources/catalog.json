@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "verifiedAt": "2026-09-23",
+  "entries": [
+    {
+      "id": "motion-react-core",
+      "kind": "animation-library",
+      "name": "Motion for React",
+      "summary": "Use for custom React animation, gestures, layout transitions, and scroll-linked effects when the project needs an animation API rather than a prebuilt visual component.",
+      "useCases": ["custom-animation", "gestures", "layout-transition", "scroll-linked-motion"],
+      "stacks": ["React", "JavaScript", "TypeScript"],
+      "sourceUrl": "https://github.com/motiondivision/motion",
+      "sourceCommit": "823947dcc1703fb7a99e9801dddafb423c34fa76",
+      "sourcePath": "packages/motion/LICENSE.md",
+      "sourceFileUrl": "https://github.com/motiondivision/motion/blob/823947dcc1703fb7a99e9801dddafb423c34fa76/packages/motion/LICENSE.md",
+      "docsUrl": "https://motion.dev/docs/react-animation",
+      "license": {
+        "code": "MIT",
+        "scope": "Motion package code; verify any copied example or other site content separately.",
+        "evidenceUrl": "https://github.com/motiondivision/motion/blob/823947dcc1703fb7a99e9801dddafb423c34fa76/packages/motion/LICENSE.md"
+      },
+      "adoption": {
+        "method": "npm-dependency-if-needed",
+        "package": "motion",
+        "dependenciesKnown": true,
+        "addsDependencies": ["motion"],
+        "notes": "Do not add if the project already uses a compatible Motion package. Check current React/server-component guidance and reduced-motion behavior."
+      },
+      "verifiedAt": "2026-09-23",
+      "verificationNotes": "Official docs describe React animation, transitions, variants, and scroll-triggered animation. Package license checked in the official repository."
+    },
+    {
+      "id": "kokonut-shape-hero",
+      "kind": "component",
+      "name": "Kokonut UI: Shapes Hero",
+      "summary": "Reference or adapt a hero with translucent geometric shapes that drop in and float; use only when motion supports the product's visual identity.",
+      "useCases": ["animated-hero", "decorative-depth", "landing-page"],
+      "stacks": ["React", "Tailwind CSS", "Motion"],
+      "sourceUrl": "https://github.com/kokonut-labs/kokonutui",
+      "sourceCommit": "83eec6d982d400a18438001a8efdbac1f159dd43",
+      "sourcePath": "components/kokonutui/shape-hero.tsx",
+      "sourceFileUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/components/kokonutui/shape-hero.tsx",
+      "docsUrl": "https://kokonutui.com/docs/backgrounds/shape-hero",
+      "registryItem": "@kokonutui/shape-hero",
+      "license": {
+        "code": "MIT",
+        "scope": "The public Kokonut UI repository. Check any separately linked paid/proprietary material independently.",
+        "evidenceUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/components/kokonutui/shape-hero.tsx",
+        "repositoryLicenseUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/LICENSE"
+      },
+      "adoption": {
+        "method": "official-docs-and-reviewed-source",
+        "dependenciesKnown": false,
+        "addsDependencies": [],
+        "notes": "Review generated source and exact dependencies before accepting. Requires project compatibility with React, Tailwind CSS, and Motion."
+      },
+      "verifiedAt": "2026-09-23",
+      "verificationNotes": "Official component page describes the geometric drop-in/float treatment and its React, Tailwind CSS, and Motion stack."
+    },
+    {
+      "id": "kokonut-background-paths",
+      "kind": "component",
+      "name": "Kokonut UI: Background Paths",
+      "summary": "Use as a reference for a hero background built from animated SVG paths; prefer a restrained treatment over continuous movement behind dense copy.",
+      "useCases": ["animated-hero", "svg-path-animation", "landing-page"],
+      "stacks": ["React", "Tailwind CSS", "Motion"],
+      "sourceUrl": "https://github.com/kokonut-labs/kokonutui",
+      "sourceCommit": "83eec6d982d400a18438001a8efdbac1f159dd43",
+      "sourcePath": "components/kokonutui/background-paths.tsx",
+      "sourceFileUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/components/kokonutui/background-paths.tsx",
+      "docsUrl": "https://kokonutui.com/docs/backgrounds/background-paths",
+      "registryItem": "@kokonutui/background-paths",
+      "license": {
+        "code": "MIT",
+        "scope": "The public Kokonut UI repository. Check any separately linked paid/proprietary material independently.",
+        "evidenceUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/components/kokonutui/background-paths.tsx",
+        "repositoryLicenseUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/LICENSE"
+      },
+      "adoption": {
+        "method": "official-docs-and-reviewed-source",
+        "dependenciesKnown": false,
+        "addsDependencies": [],
+        "notes": "Verify the current slug and registry source. Review reduced-motion fallback, contrast, and copy visibility."
+      },
+      "verifiedAt": "2026-09-23",
+      "verificationNotes": "Official Kokonut component docs identify this as animated SVG path background using Motion."
+    },
+    {
+      "id": "kokonut-card-stack",
+      "kind": "component",
+      "name": "Kokonut UI: Stack",
+      "summary": "Reference for an expandable product-card stack that reveals details on interaction; use when progressive disclosure fits the content, not as a generic card decoration.",
+      "useCases": ["interactive-product-presentation", "expandable-cards", "feature-details"],
+      "stacks": ["React", "Tailwind CSS", "Motion"],
+      "sourceUrl": "https://github.com/kokonut-labs/kokonutui",
+      "sourceCommit": "83eec6d982d400a18438001a8efdbac1f159dd43",
+      "sourcePath": "components/kokonutui/card-stack.tsx",
+      "sourceFileUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/components/kokonutui/card-stack.tsx",
+      "docsUrl": "https://kokonutui.com/docs/cards/card-stack",
+      "registryItem": "@kokonutui/card-stack",
+      "license": {
+        "code": "MIT",
+        "scope": "The public Kokonut UI repository. Check any separately linked paid/proprietary material independently.",
+        "evidenceUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/components/kokonutui/card-stack.tsx",
+        "repositoryLicenseUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/LICENSE"
+      },
+      "adoption": {
+        "method": "official-docs-and-reviewed-source",
+        "dependenciesKnown": false,
+        "addsDependencies": [],
+        "notes": "Confirm keyboard operation and reduced-motion behavior in the source before adapting."
+      },
+      "verifiedAt": "2026-09-23",
+      "verificationNotes": "Official component page describes an interactive expanding stack of product cards."
+    },
+    {
+      "id": "kokonut-dynamic-text",
+      "kind": "component",
+      "name": "Kokonut UI: Dynamic Text",
+      "summary": "Reference for animated text replacement. Use only when changing words remain understandable without animation and do not undermine the meaning of the headline.",
+      "useCases": ["animated-copy", "text-transition", "hero-copy"],
+      "stacks": ["React", "Tailwind CSS", "Motion"],
+      "sourceUrl": "https://github.com/kokonut-labs/kokonutui",
+      "sourceCommit": "83eec6d982d400a18438001a8efdbac1f159dd43",
+      "sourcePath": "components/kokonutui/dynamic-text.tsx",
+      "sourceFileUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/components/kokonutui/dynamic-text.tsx",
+      "docsUrl": "https://kokonutui.com/docs/texts/dynamic-text",
+      "registryItem": "@kokonutui/dynamic-text",
+      "license": {
+        "code": "MIT",
+        "scope": "The public Kokonut UI repository. Check any separately linked paid/proprietary material independently.",
+        "evidenceUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/components/kokonutui/dynamic-text.tsx",
+        "repositoryLicenseUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/LICENSE"
+      },
+      "adoption": {
+        "method": "official-docs-and-reviewed-source",
+        "dependenciesKnown": false,
+        "addsDependencies": [],
+        "notes": "Avoid rapidly cycling copy; preserve a useful static default and verify screen-reader announcements."
+      },
+      "verifiedAt": "2026-09-23",
+      "verificationNotes": "Official component page describes a multilingual animated text switcher with enter/exit transitions."
+    },
+    {
+      "id": "kokonut-slide-text-button",
+      "kind": "component",
+      "name": "Kokonut UI: Slide Text Button",
+      "summary": "Reference for a small text-slide hover interaction on a link or button; keep the label understandable and the control usable without hover.",
+      "useCases": ["button-interaction", "link-hover", "micro-interaction"],
+      "stacks": ["React", "Tailwind CSS", "Motion"],
+      "sourceUrl": "https://github.com/kokonut-labs/kokonutui",
+      "sourceCommit": "83eec6d982d400a18438001a8efdbac1f159dd43",
+      "sourcePath": "components/kokonutui/slide-text-button.tsx",
+      "sourceFileUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/components/kokonutui/slide-text-button.tsx",
+      "docsUrl": "https://kokonutui.com/docs/buttons/slide-text-button",
+      "registryItem": "@kokonutui/slide-text-button",
+      "license": {
+        "code": "MIT",
+        "scope": "The public Kokonut UI repository. Check any separately linked paid/proprietary material independently.",
+        "evidenceUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/components/kokonutui/slide-text-button.tsx",
+        "repositoryLicenseUrl": "https://github.com/kokonut-labs/kokonutui/blob/83eec6d982d400a18438001a8efdbac1f159dd43/LICENSE"
+      },
+      "adoption": {
+        "method": "official-docs-and-reviewed-source",
+        "dependenciesKnown": false,
+        "addsDependencies": [],
+        "notes": "Ensure focus-visible gets an equivalent treatment; hover cannot be the only way to understand the action."
+      },
+      "verifiedAt": "2026-09-23",
+      "verificationNotes": "Official component page describes vertical text-slide hover variants built with React, Motion, and Tailwind CSS."
+    },
+    {
+      "id": "bklit-line-chart",
+      "kind": "component",
+      "name": "Bklit UI: Line Chart",
+      "summary": "Composable line chart for time-series data in React dashboards; consider whether a chart is clearer than a compact table or summary.",
+      "useCases": ["time-series-chart", "dashboard-visualization", "animated-data-entry"],
+      "stacks": ["React", "Tailwind CSS", "shadcn/ui"],
+      "sourceUrl": "https://github.com/bklit/bklit-ui",
+      "sourceCommit": "0dfdfc57ca068470ccfb93c4501cebc555c9054d",
+      "sourcePath": "apps/web/public/r/line-chart.json",
+      "sourceFileUrl": "https://github.com/bklit/bklit-ui/blob/0dfdfc57ca068470ccfb93c4501cebc555c9054d/apps/web/public/r/line-chart.json",
+      "docsUrl": "https://bklit.com/docs/components/line-chart",
+      "registryItem": "@bklit/line-chart",
+      "license": {
+        "code": "MIT",
+        "scope": "Chart components in packages/ui / the shadcn registry only. Bklit Studio is proprietary and must not be copied, redistributed, or treated as MIT.",
+        "evidenceUrl": "https://github.com/bklit/bklit-ui/blob/0dfdfc57ca068470ccfb93c4501cebc555c9054d/README.md#license",
+        "repositoryLicenseUrl": "https://github.com/bklit/bklit-ui/blob/0dfdfc57ca068470ccfb93c4501cebc555c9054d/LICENSE",
+        "excludedLicenseUrl": "https://github.com/bklit/bklit-ui/blob/0dfdfc57ca068470ccfb93c4501cebc555c9054d/LICENSE-STUDIO.md"
+      },
+      "adoption": {
+        "method": "official-docs-and-reviewed-source",
+        "dependenciesKnown": false,
+        "addsDependencies": [],
+        "notes": "Read the current chart docs and manifest; review data accessibility, responsive labels, animation settings, and the generated source. Studio may be used as a hosted preview only; do not reuse its proprietary implementation."
+      },
+      "verifiedAt": "2026-09-23",
+      "verificationNotes": "Official README says packages/ui and shadcn chart components are MIT while Bklit Studio is proprietary."
+    }
+  ]
+}
